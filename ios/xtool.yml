@@ -1,0 +1,4 @@
+version: 1
+bundleID: app.pulsar
+infoPath: xtool-Info.plist
+iconPath: Pulsar/Assets.xcassets/AppIcon.appiconset/icon.png
